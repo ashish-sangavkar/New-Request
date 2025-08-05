@@ -1,0 +1,24 @@
+{
+  "user": [
+    {
+      "rollno": 101,
+      "name": "Ashish Sangavkar",
+      "class": "FY"
+    },
+    {
+      "rollno": 102,
+      "name": "Akshay Malkar",
+      "class": "FY"
+    },
+    {
+      "rollno": 103,
+      "name": "Ajay Sargar",
+      "class": "FY"
+    },
+    {
+      "rollno": 104,
+      "name": "Sujal Singh",
+      "class": "FY"
+    }
+  ]
+}
